@@ -37,7 +37,7 @@ def esta_curtido():
             vermelhos += 1
     return vermelhos
 
-webbrowser.open('https://www.tiktok.com/@oreidosites')
+webbrowser.open('https://www.tiktok.com/')
 sleep(6)
 pyautogui.click(171, 533, duration=1)  # abre o primeiro vídeo
 sleep(4)
